@@ -136,7 +136,8 @@
   },
   "enabledPlugins": {
     "superpowers@claude-plugins-official": true,
-    "resend@claude-plugins-official": true
+    "resend@claude-plugins-official": true,
+    "slack@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "agent-plugins-for-aws": {
